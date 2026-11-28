@@ -1,0 +1,3 @@
+Stonebridge Clinic escalation notes
+Blood pressure calls
+At Stonebridge Clinic, transfer a caller to the nurse when a home blood pressure reading is 190/120 mmHg or higher with symptoms.

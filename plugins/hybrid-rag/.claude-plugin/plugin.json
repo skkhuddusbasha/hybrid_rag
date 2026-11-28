@@ -1,0 +1,19 @@
+{
+  "name": "hybrid-rag",
+  "displayName": "Hybrid RAG for Healthcare Support",
+  "version": "1.0.0",
+  "description": "Query, triage-tune and extend a hybrid (dense + BM25 + knowledge-graph) healthcare RAG from Claude Code: MCP server, Apify web-crawl ingestion and the retrieval triage agent.",
+  "keywords": [
+    "rag",
+    "healthcare",
+    "retrieval",
+    "mcp",
+    "apify",
+    "evaluation"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Hybrid RAG project"
+  },
+  "privacyPolicyUrl": "https://docs.apify.com/legal/privacy-policy"
+}

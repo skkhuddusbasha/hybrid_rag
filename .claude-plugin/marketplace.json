@@ -1,0 +1,12 @@
+{
+  "name": "hybrid-rag-local",
+  "owner": { "name": "Hybrid RAG project" },
+  "metadata": { "description": "Local marketplace for the healthcare hybrid-RAG plugin" },
+  "plugins": [
+    {
+      "name": "hybrid-rag",
+      "source": "./plugins/hybrid-rag",
+      "description": "Query, triage-tune and extend the hybrid healthcare RAG: MCP server, Apify crawl ingestion, retrieval triage agent."
+    }
+  ]
+}

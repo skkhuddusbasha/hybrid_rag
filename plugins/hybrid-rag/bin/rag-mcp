@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Starts the hybrid-rag MCP server (stdio). Claude Code does not activate a virtualenv, so `rag` is usually NOT on PATH:
+# find it explicitly. Order: $RAG_BIN -> `rag` on PATH -> the repo's own .venv (plugin is read in place from the repo).
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ROOT="${RAG_HOME:-$(cd "$HERE/../../.." && pwd)}"            # plugins/hybrid-rag/bin -> repo root
+for c in "${RAG_BIN:-}" "$(command -v rag 2>/dev/null)" "$ROOT/.venv/bin/rag"; do
+  if [ -n "$c" ] && [ -x "$c" ]; then cd "$ROOT" 2>/dev/null; exec "$c" mcp; fi
+done
+echo "rag-mcp: cannot find the 'rag' CLI. Run 'pip install -e .' in the repo, or set RAG_BIN=/path/to/rag (or RAG_HOME=<repo>)." >&2
+exit 127

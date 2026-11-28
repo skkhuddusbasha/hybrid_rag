@@ -1,0 +1,26 @@
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# generated at runtime (rebuild with `rag ingest`, `rag tune`, `rag mcp-demo`)
+qdrant_data/
+graph_data/
+trace/
+report/
+workspaces/
+data/crawled/
+
+# local / secrets (keys are read from the environment only)
+.env
+.env.*
+*.key
+.claude/settings.local.json
+.claude/
+
+# misc
+.DS_Store
+*.log

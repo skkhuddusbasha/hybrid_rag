@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hybrid-rag": {
+      "command": ".venv/bin/rag",
+      "args": ["mcp"],
+      "env": { "RAG_WS": "bench", "RAG_DATA": "data/synthetic/docs" }
+    },
+    "apify": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=apify/website-content-crawler",
+      "headers": { "Authorization": "Bearer ${APIFY_TOKEN}" }
+    }
+  }
+}

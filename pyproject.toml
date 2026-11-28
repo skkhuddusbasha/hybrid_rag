@@ -1,0 +1,23 @@
+[project]
+name = "hybrid-rag"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["qdrant-client>=1.15", "fastembed>=0.7", "anthropic", "openai", "pyyaml", "numpy", "networkx", "pypdf", "pypdfium2",
+  "rapidocr-onnxruntime", "mcp>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest", "fpdf2"]
+
+[project.scripts]
+rag = "hybrid_rag.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+markers = ["slow: downloads models"]
